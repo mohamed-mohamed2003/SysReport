@@ -1,0 +1,50 @@
+==========================================================
+  SysReport — System Information & Health Check
+==========================================================
+  Generated : 2026-03-08 01:16:29
+  Status    : NEEDS ATTENTION
+==========================================================
+
+[ SYSTEM ]
+  Hostname     : hamudyspc
+  OS           : Windows 11
+  Architecture : AMD64
+  Processor    : AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+  Boot Time    : 2026-03-07 12:16:31
+  Uptime       : 12h 59m 57s
+
+[ CPU ]
+  Cores    : 8 physical / 16 logical
+  Usage    : 6.7%
+  Freq     : 3701.0 MHz
+
+[ MEMORY ]
+  RAM  : 11.4 / 15.9 GB (71.7%)
+  Swap : 0.63 / 14.0 GB (4.5%)
+
+[ DISK ]
+  C:\ — 871.66/930.0 GB (93.7%)
+
+[ NETWORK ]
+  Ethernet             UP     IPv4: 10.0.0.3
+  Ethernet 2           UP     IPv4: 192.168.56.1
+  Wi-Fi                DOWN   IPv4: 169.254.116.58
+  Local Area Connection* 3 DOWN   IPv4: 169.254.48.252
+  Local Area Connection* 4 DOWN   IPv4: 169.254.141.46
+  Loopback Pseudo-Interface 1 UP     IPv4: 127.0.0.1
+
+[ HEALTH FLAGS ]
+
+  [WARNING] Disk: Disk C:\ is getting full: 93.7% used (58.35 GB free)
+  Recommendation: Consider cleaning up files or archiving old data.
+
+  [INFO] Network: Interface 'Wi-Fi' has an IP assigned but is currently down.
+  Recommendation: Check cable connections or network adapter settings.
+
+  [INFO] Network: Interface 'Local Area Connection* 3' has an IP assigned but is currently down.
+  Recommendation: Check cable connections or network adapter settings.
+
+  [INFO] Network: Interface 'Local Area Connection* 4' has an IP assigned but is currently down.
+  Recommendation: Check cable connections or network adapter settings.
+
+==========================================================

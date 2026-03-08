@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-03-08 01:16:43",
+  "system": {
+    "hostname": "hamudyspc",
+    "os": "Windows 11",
+    "version": "10.0.26200",
+    "architecture": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "boot_time": "2026-03-07 12:16:31",
+    "uptime": "13h 0m 12s"
+  },
+  "cpu": {
+    "physical_cores": 8,
+    "logical_cores": 16,
+    "usage_percent": 6.1,
+    "freq_current_mhz": 3701.0,
+    "freq_max_mhz": 3701.0
+  },
+  "memory": {
+    "ram_total_gb": 15.9,
+    "ram_used_gb": 11.43,
+    "ram_free_gb": 4.46,
+    "ram_percent": 71.9,
+    "swap_total_gb": 14.0,
+    "swap_used_gb": 0.63,
+    "swap_percent": 4.5
+  },
+  "disks": [
+    {
+      "device": "C:\\",
+      "mountpoint": "C:\\",
+      "fstype": "NTFS",
+      "total_gb": 930.0,
+      "used_gb": 871.65,
+      "free_gb": 58.36,
+      "percent": 93.7
+    }
+  ],
+  "network": [
+    {
+      "name": "Ethernet",
+      "ipv4": "10.0.0.3",
+      "mac": "D8-43-AE-CC-72-AE",
+      "is_up": true
+    },
+    {
+      "name": "Ethernet 2",
+      "ipv4": "192.168.56.1",
+      "mac": "0A-00-27-00-00-0A",
+      "is_up": true
+    },
+    {
+      "name": "Wi-Fi",
+      "ipv4": "169.254.116.58",
+      "mac": "3C-0A-F3-0E-D1-4F",
+      "is_up": false
+    },
+    {
+      "name": "Local Area Connection* 3",
+      "ipv4": "169.254.48.252",
+      "mac": "3E-0A-F3-0E-F1-6F",
+      "is_up": false
+    },
+    {
+      "name": "Local Area Connection* 4",
+      "ipv4": "169.254.141.46",
+      "mac": "3E-0A-F3-0E-E1-7F",
+      "is_up": false
+    },
+    {
+      "name": "Loopback Pseudo-Interface 1",
+      "ipv4": "127.0.0.1",
+      "mac": "N/A",
+      "is_up": true
+    }
+  ],
+  "top_processes": [
+    {
+      "memory_percent": 4.7996805332637056e-05,
+      "cpu_percent": 0.0,
+      "name": "System Idle Process",
+      "pid": 0
+    },
+    {
+      "memory_percent": 0.012551164594484592,
+      "cpu_percent": 0.0,
+      "name": "System",
+      "pid": 4
+    },
+    {
+      "memory_percent": 0.3893020880530192,
+      "cpu_percent": 0.0,
+      "name": "",
+      "pid": 236
+    },
+    {
+      "memory_percent": 0.2765335939239884,
+      "cpu_percent": 0.0,
+      "name": "Registry",
+      "pid": 280
+    },
+    {
+      "memory_percent": 0.024094396276983805,
+      "cpu_percent": 0.0,
+      "name": "GameInputRedistService.exe",
+      "pid": 484
+    }
+  ],
+  "health_status": "NEEDS ATTENTION",
+  "flags": [
+    {
+      "severity": "WARNING",
+      "category": "Disk",
+      "message": "Disk C:\\ is getting full: 93.7% used (58.36 GB free)",
+      "recommendation": "Consider cleaning up files or archiving old data."
+    },
+    {
+      "severity": "INFO",
+      "category": "Network",
+      "message": "Interface 'Wi-Fi' has an IP assigned but is currently down.",
+      "recommendation": "Check cable connections or network adapter settings."
+    },
+    {
+      "severity": "INFO",
+      "category": "Network",
+      "message": "Interface 'Local Area Connection* 3' has an IP assigned but is currently down.",
+      "recommendation": "Check cable connections or network adapter settings."
+    },
+    {
+      "severity": "INFO",
+      "category": "Network",
+      "message": "Interface 'Local Area Connection* 4' has an IP assigned but is currently down.",
+      "recommendation": "Check cable connections or network adapter settings."
+    }
+  ]
+}
