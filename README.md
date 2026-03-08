@@ -63,6 +63,7 @@ python main.py --quiet --save json
 ## Sample Output
 
 ![Demo](demo.png)
+![Demo](demo2.png)
 
 ---
 
